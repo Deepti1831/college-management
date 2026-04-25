@@ -1,0 +1,217 @@
+/* =========================
+   RESET
+========================= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins", sans-serif;
+}
+
+/* =========================
+   BODY
+========================= */
+body{
+    background:#f1f5f9;
+    color:#111827;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+.sidebar{
+    width:220px;
+    height:100vh;
+    background:#1e293b;
+    color:white;
+    position:fixed;
+    top:0;
+    left:0;
+    padding:20px;
+}
+
+.sidebar h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.sidebar a{
+    display:block;
+    padding:12px;
+    color:white;
+    text-decoration:none;
+    border-radius:6px;
+    margin:5px 0;
+    transition:0.3s;
+}
+
+.sidebar a:hover{
+    background:#334155;
+}
+
+/* =========================
+   MAIN FIX (IMPORTANT CENTER FIX)
+========================= */
+/* MAIN AREA FIX (CENTER EVERYTHING) */
+/* MAIN AREA FIX */
+.main {
+    margin-left:220px;
+    padding:30px;
+
+    /* Remove flex centering */
+    display:block;
+}
+
+/* CENTER BOX */
+.container {
+    width:100%;
+    max-width:900px;
+
+    background:white;
+    padding:25px;
+    border-radius:12px;
+
+    /* Center horizontally */
+    margin:0 auto;
+
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* =========================
+   HEADINGS
+========================= */
+h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+/* =========================
+   FORM
+========================= */
+form{
+    text-align:center;
+}
+
+input, select{
+    width:80%;
+    max-width:400px;
+    padding:10px;
+    margin:10px auto;
+    display:block;
+    border:1px solid #d1d5db;
+    border-radius:6px;
+    outline:none;
+}
+
+input:focus, select:focus{
+    border-color:#3b82f6;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+button{
+    padding:10px 18px;
+    background:#3b82f6;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#2563eb;
+}
+
+/* DELETE LINK */
+a{
+    color:#ef4444;
+    text-decoration:none;
+    margin-left:10px;
+}
+
+a:hover{
+    text-decoration:underline;
+}
+
+/* =========================
+   TABLE
+========================= */
+table{
+    width:100%;
+    margin-top:20px;
+    border-collapse:collapse;
+}
+
+th{
+    background:#3b82f6;
+    color:white;
+    padding:12px;
+}
+
+td{
+    padding:12px;
+    text-align:center;
+    border-bottom:1px solid #e5e7eb;
+}
+
+/* =========================
+   COURSE CARD BOX
+========================= */
+.course-box{
+    background:#f8fafc;
+    padding:15px;
+    margin:15px 0;
+    border-radius:10px;
+    border-left:5px solid #3b82f6;
+}
+
+/* =========================
+   COURSE HEADER (EDIT/DELETE FIX)
+========================= */
+.course-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.actions{
+    display:flex;
+    gap:10px;
+}
+
+/* =========================
+   MODAL
+========================= */
+.modal{
+    display:none;
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+    width:320px;
+    z-index:1000;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media(max-width:768px){
+    .sidebar{
+        width:180px;
+    }
+
+    .main{
+        margin-left:180px;
+        padding:15px;
+    }
+
+    .container{
+        max-width:95%;
+    }
+}
